@@ -1,0 +1,34 @@
+RINGTUN BYGGKONSULT – NY WEBBPLATS
+27 november 2026
+
+LADDA UPP ALLA FILER
+Paketet innehåller 14 huvudsidor, bild- och typsnittsfiler samt kopior på äldre webbadresser. Ladda upp hela innehållet, inklusive assets, styles.css, script.js och .nojekyll. HTML-filerna kan visas direkt, på GitHub Pages eller på vanligt webbhotell. Ingen bygginstallation krävs.
+
+KONTAKT
+Alla telefonlänkar går till 070-294 39 27.
+Alla mejlknappar går till ronald.ringtun@gmail.com.
+Kontakt sker via telefon eller besökarens mejlprogram. Inget formulär eller extern formulärtjänst används, och inga meddelanden lagras på webbplatsen.
+
+INNEHÅLL
+Tjänster: kontrollansvarig enligt PBL, projektledning, projektering/ritningar och besiktning/rådgivning. Alla övriga tjänster från originalsidan finns samlade på tjänstesidan, inklusive tillgänglighet, energi, brand/VVS, avtal, byggmaterial och mindre reparationer.
+Referenser: Hasslö, Långö och tre offentliga uppdrag under Ronalds tidigare tid på Karlskrona kommun. Dessa offentliga uppdrag påstås inte vara uppdrag som det nuvarande företaget har genomfört.
+Kundomdömen är de tre referenser som Ronald själv publicerat på sin befintliga webbplats. Inga Google-stjärnor, betygssnitt eller nya kundcitat har hittats på eller lagts till.
+
+BILDER OCH LOGOTYP
+Fotografier och logotyp är hämtade från https://ringtunbyggkonsult.se/.
+Hero på dator: originalsidan använde samma bostadsgata i kvällsljus. Bilden är en miljöbild och identifieras inte som Ronalds eget projekt. På mobil visas det egna referenshuset på Hasslö för att motivet ska fungera bättre i stående format.
+Projektbilder och porträtt är originalsidans egna publicerade bilder. Inga AI-genererade projekt eller porträtt har lagts till. Bilder har optimerats till WebP och finns i mindre storlekar. Gamla originalbilder kan inte få mer äkta detalj än källan; därför hålls små offentliga projektbilder till rimlig visningsstorlek.
+Logotypens form och text är bevarade. Vit bakgrund blandas bort vid visning på de ljusa ytorna. Favicon använder bokstaven R.
+
+SEO OCH LANSERING
+Titlar, metabeskrivningar, beskrivande länkar, bildbeskrivningar, företagsdata och sitemap ingår. Canonical och sitemap utgår från https://ringtunbyggkonsult.se. Byt dessa om den slutliga domänen blir en annan.
+De äldre adresserna /tj-nster, /om, /referenser och /kontakt finns även som mappar med index.html. De behåller samma canonical som motsvarande innehåll. Kontrollera adresserna efter lansering, bevara eventuell Search Console-verifiering och lämna mejlens DNS-poster oförändrade vid domänflytt.
+Ingen Google-placering kan garanteras. Publicera på ordinarie domän först när Ronald har godkänt kontaktuppgifter, kompetens och projektbeskrivningar. Ingen ändring av den befintliga webbplatsen har gjorts.
+
+UNDERHÅLL
+Ändra texter direkt i respektive HTML-fil. Kopiorna i äldre URL-mappar behöver uppdateras samtidigt. Bildfilerna ligger i assets. Färger, avstånd och mobilanpassning ligger i styles.css. Projektfilter, mobilmeny och bildvisning finns i script.js.
+
+Typsnitt DM Sans: licens i licenses/DM-Sans.txt.
+
+KONTROLLERAT
+Alla 14 huvudsidor kontrollerade vid 320 px bredd utan vågrät överrinning. Startsida granskad vid 390 px och på dator; kontakt vid 768 px. Mobilmenyn, projektfiltret och bilddialogen är funktionsprovade. 449 lokala länkar/resursreferenser kontrollerade utan trasiga mål. Ingen telefonuppringning eller e-post skickad vid test.
